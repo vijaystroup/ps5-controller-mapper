@@ -1,0 +1,82 @@
+{
+  "buttons": {
+    "11": {
+      "type": "key",
+      "value": "up",
+      "display": "Up"
+    },
+    "12": {
+      "type": "key",
+      "value": "down",
+      "display": "Down"
+    },
+    "3": {
+      "type": "key",
+      "value": "1",
+      "display": "1"
+    },
+    "2": {
+      "type": "key",
+      "value": "2",
+      "display": "2"
+    },
+    "0": {
+      "type": "key",
+      "value": "3",
+      "display": "3"
+    },
+    "1": {
+      "type": "key",
+      "value": "4",
+      "display": "4"
+    },
+    "13": {
+      "type": "key",
+      "value": "left",
+      "display": "Left"
+    },
+    "14": {
+      "type": "key",
+      "value": "right",
+      "display": "Right"
+    },
+    "7": {
+      "type": "mouse",
+      "value": "left"
+    },
+    "8": {
+      "type": "mouse",
+      "value": "right"
+    }
+  },
+  "axes": {
+    "3": {
+      "type": "scroll_y",
+      "sensitivity": 8,
+      "invert": true
+    },
+    "1": {
+      "type": "mouse_y",
+      "sensitivity": 18,
+      "invert": false
+    },
+    "0": {
+      "type": "mouse_x",
+      "sensitivity": 18,
+      "invert": false
+    },
+    "2": {
+      "type": "scroll_x",
+      "sensitivity": 8,
+      "invert": false
+    },
+    "5": {
+      "type": "key",
+      "sensitivity": 8,
+      "invert": false,
+      "value": "enter",
+      "display": "Return",
+      "threshold": 1.3877787807814457e-16
+    }
+  }
+}
